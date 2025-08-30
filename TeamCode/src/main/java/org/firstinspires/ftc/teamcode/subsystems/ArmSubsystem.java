@@ -48,7 +48,7 @@ public class ArmSubsystem extends SubsystemBase {
         dcLExtend = hMap.get(DcMotorEx.class, LEFT_EXTEND_NAME);
         dcRExtend = hMap.get(DcMotorEx.class, RIGHT_EXTEND_MOTOR_NAME);
 
-        initializeDashboard(telemetry);
+//        initializeDashboard(telemetry);
 
         lExtend = MotorUtil.initializeMotor(hMap,
                 LEFT_EXTEND_NAME,
@@ -78,8 +78,8 @@ public class ArmSubsystem extends SubsystemBase {
     @Override
     public void periodic() {
 
-        sendAllTelemetry();
-        mTelemetry.update();
+//        sendAllTelemetry();
+//        mTelemetry.update();
         elbow.setPosition(currentState.getElbowSetpoint());
 
 
